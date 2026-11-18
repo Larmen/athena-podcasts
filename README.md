@@ -1,8 +1,19 @@
 # Athena Podcasts
 
-A minimalist Android podcast player: subscribe to RSS feeds (public or paid/private), download new episodes automatically in the background, and play them with play/pause, back 10 s and forward 30 s. No streaming. Monochrome look shared with [Athena Launcher](../athena-launcher). Android 16 and 17 only. MIT licensed.
+A minimalist Android podcast player: subscribe to RSS feeds (public or paid/private), download new episodes automatically in the background, and play them with play/pause, back 10 s and forward 30 s. No streaming. Monochrome look shared with [Athena Launcher](https://github.com/Larmen/athena-launcher). Android 16 and 17 only. MIT licensed.
 
 Development is spec-driven: start with [CLAUDE.md](CLAUDE.md) and `specs/001-podcasts-core/`.
+
+## Screenshots
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/podcasts.png" width="200" alt="Subscriptions"><br>Subscriptions</td>
+<td align="center"><img src="docs/screenshots/episodes.png" width="200" alt="Episodes of a podcast"><br>Episodes of a podcast</td>
+<td align="center"><img src="docs/screenshots/player.png" width="200" alt="Player"><br>Player</td>
+<td align="center"><img src="docs/screenshots/queue.png" width="200" alt="Queue"><br>Queue</td>
+</tr>
+</table>
 
 ## Name
 The app is called **Athena Podcasts**. Its Android package id stays `se.anders.athenapodcaster` (and the settings-file tag `athena-podcaster`), so existing installs keep their feeds, downloads and settings; only the visible name changed.
