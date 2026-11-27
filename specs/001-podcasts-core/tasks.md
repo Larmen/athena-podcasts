@@ -99,3 +99,7 @@ Order matters. Each task leaves the app building. `[P]` = can run in parallel wi
 - [x] T11.2 (2026-11-12; 4 JVM tests, migration 4→5 emulator test) Parser + `showNotesToText`, `Episode.description`, DB v5 + migration, merge
 - [~] T11.3 (2026-11-12; builds, lint clean; the sheet was not looked at on a screen) `EpisodeDetailsSheet`, Details button on episode rows and the player
 - [~] T11.4 (2026-11-12) JVM and emulator suites green; not yet tried on the phone Tests, emulator look, install
+
+## Phase 12 – Lower for navigator cues · FR-130
+- [x] N1 `CueDucker` in `PlaybackService` + unit test
+- [~] N2 Verify with Athena Navigator (emulator: a playing episode went to 20 % and back for each cue and kept playing); still to do: a ride on the phone

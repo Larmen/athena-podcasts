@@ -170,3 +170,6 @@ androidx.core, activity-compose, lifecycle-viewmodel-compose, compose BOM + mate
 | Launcher bridge needs launcher changes and same-key signing | Med | Manual JSON import fallback (FR-063); cross-repo task T5.0 |
 | Untested on Android 16 | Med | Accepted (as in launcher) |
 | Large feeds / memory | Low | Streaming parser, size caps, paging in the episode list |
+
+## Lower for navigator cues (FR-130)
+`playback/CueDucker`: a receiver registered by `PlaybackService` for `se.anders.athenanavigator.action.DUCK` (extra `duration_ms`), exported but requiring the sender to hold the navigator's signature permission. It sets `ExoPlayer.volume`, which is separate from the volume Media3 applies for audio focus. A broadcast rather than audio focus, because focus does not say who is asking, and a speech player pauses instead of ducking. The action, extra and permission names are a contract with `../athena-navigator`; change them there too. No new dependency.

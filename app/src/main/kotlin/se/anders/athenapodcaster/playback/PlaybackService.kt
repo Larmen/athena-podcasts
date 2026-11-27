@@ -66,6 +66,7 @@ private const val MIRRORED_UPCOMING = 10
 @OptIn(UnstableApi::class) // FileDataSource / DefaultMediaSourceFactory: Media3's documented way to restrict sources
 class PlaybackService : MediaLibraryService() {
     private var session: MediaLibrarySession? = null
+    private var ducker: CueDucker? = null
     private var exo: ExoPlayer? = null
     private var queueRows: List<EpisodeWithFeed> = emptyList()
     private var syncJob: Job? = null
@@ -89,6 +90,7 @@ class PlaybackService : MediaLibraryService() {
             .setSeekForwardIncrementMs(SEEK_FORWARD_MS)
             .build()
         exo = player
+        ducker = CueDucker(this, player).also { it.register() } // FR-130
         // Headset and Bluetooth next / previous keys skip 30 s forward / 10 s back (there is no next episode to go to).
         // Tapping the notification or the lock-screen Now Playing widget opens the app on the player.
         val openPlayer = PendingIntent.getActivity(
@@ -286,6 +288,7 @@ class PlaybackService : MediaLibraryService() {
     }
 
     override fun onDestroy() {
+        ducker?.release()
         PlayerWidget.refresh(this, WidgetState())
         ticker?.cancel()
         session?.run {

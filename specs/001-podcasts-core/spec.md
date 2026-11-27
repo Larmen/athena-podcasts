@@ -78,6 +78,7 @@ As a listener I want to line up episodes, e.g. one of show A and then one of sho
 - FR-023 Audio focus: pause on interruptions (calls), resume per platform rules; pause on headphones unplugged ("becoming noisy").
 - FR-024 Only downloaded files are playable; a missing/deleted file shows the Download state again.
 - FR-025 No automatic choice of what to play next. When an episode ends, playback continues only with the next episode in the queue (FR-100..); with an empty queue it stops, as before.
+- FR-130 Lower for navigator cues: while the playback service is running, **Athena Navigator** can ask it to turn the episode down for the length of a sound cue. The app then plays at 20 % of its volume for the requested time (at most 5 s) and returns to full volume by itself; playback is never paused, and a new request restarts the time. Only an app signed with the same key can ask (signature permission `se.anders.athenanavigator.permission.DUCK`, declared by the navigator). Audio focus behaviour towards all other apps is unchanged (FR-023). Without the navigator nothing changes.
 
 **Downloads & refresh**
 - FR-030 Periodic feed refresh via WorkManager, default every 6 hours (setting: 1 / 3 / 6 / 12 / 24 h / manual only); also a **Refresh** button on the feed list and on each feed's page (no pull-to-refresh gesture) and on app open.
