@@ -27,6 +27,6 @@ class FakeLauncherProvider : ContentProvider() {
     companion object {
         @Volatile var row: Array<Any?>? = arrayOf(1, "Dark", "Inter", 120)
         @Volatile var deny = false
-        val uri: Uri = Uri.parse("content://se.anders.athenapodcaster.test.fakelauncher/appearance")
+        val uri: Uri = Uri.parse("content://com.anderslarm.athenapodcasts.test.fakelauncher/appearance")
     }
 }

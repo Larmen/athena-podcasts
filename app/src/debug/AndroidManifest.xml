@@ -12,7 +12,7 @@
         <!-- Debug builds only: stand-in for the launcher's provider, for the instrumented tests. Not reachable by other apps. -->
         <provider
             android:name=".FakeLauncherProvider"
-            android:authorities="se.anders.athenapodcaster.test.fakelauncher"
+            android:authorities="com.anderslarm.athenapodcasts.test.fakelauncher"
             android:exported="false" />
     </application>
 </manifest>
