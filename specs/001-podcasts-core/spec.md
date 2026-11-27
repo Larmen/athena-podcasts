@@ -150,7 +150,7 @@ Evaluated approach: **do not fork a full app**. AntennaPod (GPL-3.0, Java/Kotlin
 HTTP Basic-auth feeds (username + password; host-bound `Authorization` header), autoplay of an episode you did not queue, playback speed and skip-silence, sleep timer, queue, chapters/transcripts (Podcasting 2.0), podcast search (iTunes/Podcast Index), voice search in the car ("play X"), Android Automotive OS (cars with Android built in), widgets, per-feed overrides, cloud sync, an Athena Launcher home-screen "now playing" row.
 
 ## 9. Decisions (2026-11-05)
-- Name: **Athena Podcasts**. Application id: `se.anders.athenapodcaster`. Licence: MIT. Sideload first.
+- Name: **Athena Podcasts**. Application id: `com.anderslarm.athenapodcasts` (the Play Store id; permanent once published; it was `se.anders.athenapodcaster` while sideloaded). Licence: MIT.
 - Platform: native Android (Kotlin + Compose), same toolchain and targets as Athena Launcher, so theme, fonts and settings can be shared. (Flutter was considered because of the other projects on this machine, but it would make sharing launcher settings and fonts harder.)
 - Fresh implementation on Media3 + WorkManager; no fork (§7).
 - Streaming: not supported, by design.

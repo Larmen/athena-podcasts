@@ -91,7 +91,7 @@ se.anders.athenapodcaster
 
 ### 3.7 Following the launcher's settings (FR-062, FR-063) — cross-project
 Cross-app options considered:
-1. **Read-only ContentProvider in the launcher** (chosen). Authority `se.anders.athenalauncher.appearance`, a single URI `content://…/appearance` returning one row with `themeMode`, `typeface`, `textScalePercent` and a `version` column; `notifyChange` when those settings change so Podcasts can observe via `ContentObserver`. Protected by a **signature-level custom permission** (`se.anders.athenalauncher.permission.READ_APPEARANCE`) so only apps signed with the same key can read it; Podcasts declares `<uses-permission>` and a `<queries>` entry for the provider.
+1. **Read-only ContentProvider in the launcher** (chosen). Authority `com.anderslarm.athenalauncher.appearance`, a single URI `content://…/appearance` returning one row with `themeMode`, `typeface`, `textScalePercent` and a `version` column; `notifyChange` when those settings change so Podcasts can observe via `ContentObserver`. Protected by a **signature-level custom permission** (`com.anderslarm.athenalauncher.permission.READ_APPEARANCE`) so only apps signed with the same key can read it; Podcasts declares `<uses-permission>` and a `<queries>` entry for the provider.
 2. Shared file or `Settings.System`: needs storage/WRITE_SETTINGS permissions; rejected.
 3. Manual JSON import (FR-063): always available as fallback; works with no launcher changes.
 

@@ -22,7 +22,7 @@ Rules:
 
 ## Conventions
 - Keep v1 very simple: plain visible buttons on the item they act on (Refresh, Download, Play, Played/Unplayed…); no gestures. Add gestures later via a spec.
-- App name: Athena Podcasts. Package / application id: `se.anders.athenapodcaster`. Licence: MIT.
+- App name: Athena Podcasts. Package / application id: `com.anderslarm.athenapodcasts`. Licence: MIT.
 - Feed URLs with tokens and credentials are secrets: never log or print them; log through the redaction helper.
 - Only downloaded files are played; the player has no network data source.
 - Look and feel mirrors Athena Launcher (theme tokens, fonts, text size). Copy from `../athena-launcher/app/src/main/kotlin/se/anders/athenalauncher/ui/theme/Theme.kt`; do not diverge without updating the spec.

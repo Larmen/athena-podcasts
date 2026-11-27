@@ -15,7 +15,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "se.anders.athenapodcaster"
+        applicationId = "com.anderslarm.athenapodcasts"
         minSdk = 36
         targetSdk = 37
         versionCode = 1

@@ -16,7 +16,7 @@ Development is spec-driven: start with [CLAUDE.md](CLAUDE.md) and `specs/001-pod
 </table>
 
 ## Name
-The app is called **Athena Podcasts**. Its Android package id stays `se.anders.athenapodcaster` (and the settings-file tag `athena-podcaster`), so existing installs keep their feeds, downloads and settings; only the visible name changed.
+The app is called **Athena Podcasts**. Its Android application id is `com.anderslarm.athenapodcasts` (the source packages are still `se.anders.athenapodcaster`). Installs of the older `se.anders.athenapodcaster` build are a different app: export your settings first.
 
 ## Status
 Phases 1–4 built: shared theme and settings, feeds (private feed addresses are stored encrypted), episode lists, OPML, automatic and manual downloads, periodic refresh, and playback with play/pause, back 10 s and forward 30 s. Cover art for shows and episodes (grayscale by default), and theme, typeface and text size that follow Athena Launcher. (see `specs/001-podcasts-core/tasks.md`).
